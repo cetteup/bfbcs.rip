@@ -4,11 +4,11 @@ go 1.26.0
 
 require (
 	github.com/labstack/echo/v5 v5.4.2
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 )
 
 require (
-	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	golang.org/x/sys v0.42.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
